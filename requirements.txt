@@ -1,5 +1,5 @@
-app.py
-churn_features.py
-train_model.py
-telco_customer_churn.csv
-requirements.txt
+streamlit
+scikit-learn
+pandas
+numpy
+joblib
